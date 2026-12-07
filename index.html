@@ -673,12 +673,14 @@ footer img{width:84px;margin:0 auto 10px;opacity:.95}
    הגדרות שקל לעדכן
    ========================================================= */
 
-// לינקים לדפי תשלום (חשבונית ירוקה). כל עוד ריק, יוצג חלון "צרי קשר".
+// לינקים לדפי תשלום (Grow). כל עוד ריק, יוצג חלון "צרי קשר".
+// כרגע עמוד תשלום אחד לכל המסלולים, הלקוחה בוחרת בו את המסלול.
+const GROW_PAY = "https://pay.grow.link/MTA5NTk5~3f784fa7e324ea82daeced3a97249cf8-NDQxOTU1Mw";
 const PAYMENT_LINKS = {
-  single:  "",   // כניסה חד פעמית 80 ₪
-  punch5:  "",   // כרטיסייה 5 כניסות 375 ₪
-  punch10: "",   // כרטיסייה 10 כניסות 700 ₪
-  monthly: ""    // מנוי חודשי 290 ₪ (הוראת קבע)
+  single:  GROW_PAY,   // כניסה חד פעמית 80 ₪
+  punch5:  GROW_PAY,   // כרטיסייה 5 כניסות 375 ₪
+  punch10: GROW_PAY,   // כרטיסייה 10 כניסות 700 ₪
+  monthly: GROW_PAY    // מנוי חודשי 290 ₪
 };
 
 const WHATSAPP_SHAYA = "https://wa.me/message/APCOL32WS34WI1";
